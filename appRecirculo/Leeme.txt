@@ -1,0 +1,4 @@
+Proyecto + apk:
+
+
+En el ZIP se encontrara el código fuente , y la instalación se puede realizar mediante la apk
